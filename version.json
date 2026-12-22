@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.4.0",
-  "apkUrl": "https://github.com/Abhijnan27/my-gps-camera-releases/releases/download/v3.4.0/My-GPS-Camera.apk",
-  "sizeBytes": 3582806,
-  "releaseNotes": "Added GitHub-powered in-app update checker with live download progress and one-tap install."
+  "versionCode": 27,
+  "versionName": "3.5.0",
+  "apkUrl": "https://github.com/Abhijnan27/my-gps-camera-releases/releases/download/v3.5.0/My-GPS-Camera.apk",
+  "sizeBytes": 3582810,
+  "releaseNotes": "Fast 3-lane GPS lock after turning on Location so photos never save with blank latitude/longitude."
 }
