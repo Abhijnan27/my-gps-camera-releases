@@ -1,0 +1,7 @@
+{
+  "versionCode": 26,
+  "versionName": "3.4.0",
+  "apkUrl": "https://github.com/Abhijnan27/my-gps-camera-releases/releases/download/v3.4.0/My-GPS-Camera.apk",
+  "sizeBytes": 3582806,
+  "releaseNotes": "Added GitHub-powered in-app update checker with live download progress and one-tap install."
+}
