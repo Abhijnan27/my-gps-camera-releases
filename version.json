@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.5.0",
-  "apkUrl": "https://github.com/Abhijnan27/my-gps-camera-releases/releases/download/v3.5.0/My-GPS-Camera.apk",
-  "sizeBytes": 3582810,
-  "releaseNotes": "Fast 3-lane GPS lock after turning on Location so photos never save with blank latitude/longitude."
+  "versionCode": 28,
+  "versionName": "3.6.0",
+  "apkUrl": "https://github.com/Abhijnan27/my-gps-camera-releases/releases/download/v3.6.0/My-GPS-Camera.apk",
+  "sizeBytes": 3582806,
+  "releaseNotes": "Fixed Samsung freeze/unresponsive issues and photo capture failure; added shutter watchdog and smoother live map."
 }
